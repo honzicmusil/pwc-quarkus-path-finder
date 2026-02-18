@@ -1,0 +1,67 @@
+databaseChangeLog:
+  - changeSet:
+      id: 001-create-country-table
+      author: john.wick
+      changes:
+        - createTable:
+            tableName: country
+            columns:
+              - column:
+                  name: id
+                  type: BIGSERIAL
+                  autoIncrement: true
+                  constraints:
+                    primaryKey: true
+                    nullable: false
+              - column:
+                  name: cca3
+                  type: VARCHAR(3)
+                  constraints:
+                    nullable: false
+                    unique: true
+              - column:
+                  name: name
+                  type: VARCHAR(100)
+                  constraints:
+                    nullable: false
+
+  - changeSet:
+      id: 001-create-country-border-table
+      author: john.wick
+      changes:
+        - createTable:
+            tableName: country_border
+            columns:
+              - column:
+                  name: country_id
+                  type: BIGINT
+                  constraints:
+                    nullable: false
+                    foreignKeyName: fk_border_country
+                    references: country(id)
+              - column:
+                  name: border_cca3
+                  type: VARCHAR(3)
+                  constraints:
+                    nullable: false
+        - addPrimaryKey:
+            tableName: country_border
+            columnNames: country_id, border_cca3
+            constraintName: pk_country_border
+
+  - changeSet:
+      id: 001-create-indexes
+      author: john.wick
+      changes:
+        - createIndex:
+            tableName: country
+            indexName: idx_country_cca3
+            columns:
+              - column:
+                  name: cca3
+        - createIndex:
+            tableName: country_border
+            indexName: idx_border_country_id
+            columns:
+              - column:
+                  name: country_id

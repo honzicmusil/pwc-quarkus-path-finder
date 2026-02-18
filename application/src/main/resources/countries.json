@@ -1,0 +1,2566 @@
+[
+  {
+    "cca3": "ABW",
+    "name": {
+      "common": "Aruba"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "AFG",
+    "name": {
+      "common": "Afghanistan"
+    },
+    "borders": [
+      "IRN",
+      "PAK",
+      "TKM",
+      "UZB",
+      "TJK",
+      "CHN"
+    ]
+  },
+  {
+    "cca3": "AGO",
+    "name": {
+      "common": "Angola"
+    },
+    "borders": [
+      "COG",
+      "COD",
+      "ZMB",
+      "NAM"
+    ]
+  },
+  {
+    "cca3": "AIA",
+    "name": {
+      "common": "Anguilla"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "ALA",
+    "name": {
+      "common": "Åland Islands"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "ALB",
+    "name": {
+      "common": "Albania"
+    },
+    "borders": [
+      "MNE",
+      "GRC",
+      "MKD",
+      "UNK"
+    ]
+  },
+  {
+    "cca3": "AND",
+    "name": {
+      "common": "Andorra"
+    },
+    "borders": [
+      "FRA",
+      "ESP"
+    ]
+  },
+  {
+    "cca3": "ARE",
+    "name": {
+      "common": "United Arab Emirates"
+    },
+    "borders": [
+      "OMN",
+      "SAU"
+    ]
+  },
+  {
+    "cca3": "ARG",
+    "name": {
+      "common": "Argentina"
+    },
+    "borders": [
+      "BOL",
+      "BRA",
+      "CHL",
+      "PRY",
+      "URY"
+    ]
+  },
+  {
+    "cca3": "ARM",
+    "name": {
+      "common": "Armenia"
+    },
+    "borders": [
+      "AZE",
+      "GEO",
+      "IRN",
+      "TUR"
+    ]
+  },
+  {
+    "cca3": "ASM",
+    "name": {
+      "common": "American Samoa"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "ATA",
+    "name": {
+      "common": "Antarctica"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "ATF",
+    "name": {
+      "common": "French Southern and Antarctic Lands"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "ATG",
+    "name": {
+      "common": "Antigua and Barbuda"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "AUS",
+    "name": {
+      "common": "Australia"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "AUT",
+    "name": {
+      "common": "Austria"
+    },
+    "borders": [
+      "CZE",
+      "DEU",
+      "HUN",
+      "ITA",
+      "LIE",
+      "SVK",
+      "SVN",
+      "CHE"
+    ]
+  },
+  {
+    "cca3": "AZE",
+    "name": {
+      "common": "Azerbaijan"
+    },
+    "borders": [
+      "ARM",
+      "GEO",
+      "IRN",
+      "RUS",
+      "TUR"
+    ]
+  },
+  {
+    "cca3": "BDI",
+    "name": {
+      "common": "Burundi"
+    },
+    "borders": [
+      "COD",
+      "RWA",
+      "TZA"
+    ]
+  },
+  {
+    "cca3": "BEL",
+    "name": {
+      "common": "Belgium"
+    },
+    "borders": [
+      "FRA",
+      "DEU",
+      "LUX",
+      "NLD"
+    ]
+  },
+  {
+    "cca3": "BEN",
+    "name": {
+      "common": "Benin"
+    },
+    "borders": [
+      "BFA",
+      "NER",
+      "NGA",
+      "TGO"
+    ]
+  },
+  {
+    "cca3": "BES",
+    "name": {
+      "common": "Caribbean Netherlands"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "BFA",
+    "name": {
+      "common": "Burkina Faso"
+    },
+    "borders": [
+      "BEN",
+      "CIV",
+      "GHA",
+      "MLI",
+      "NER",
+      "TGO"
+    ]
+  },
+  {
+    "cca3": "BGD",
+    "name": {
+      "common": "Bangladesh"
+    },
+    "borders": [
+      "MMR",
+      "IND"
+    ]
+  },
+  {
+    "cca3": "BGR",
+    "name": {
+      "common": "Bulgaria"
+    },
+    "borders": [
+      "GRC",
+      "MKD",
+      "ROU",
+      "SRB",
+      "TUR"
+    ]
+  },
+  {
+    "cca3": "BHR",
+    "name": {
+      "common": "Bahrain"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "BHS",
+    "name": {
+      "common": "Bahamas"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "BIH",
+    "name": {
+      "common": "Bosnia and Herzegovina"
+    },
+    "borders": [
+      "HRV",
+      "MNE",
+      "SRB"
+    ]
+  },
+  {
+    "cca3": "BLM",
+    "name": {
+      "common": "Saint Barthélemy"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "BLR",
+    "name": {
+      "common": "Belarus"
+    },
+    "borders": [
+      "LVA",
+      "LTU",
+      "POL",
+      "RUS",
+      "UKR"
+    ]
+  },
+  {
+    "cca3": "BLZ",
+    "name": {
+      "common": "Belize"
+    },
+    "borders": [
+      "GTM",
+      "MEX"
+    ]
+  },
+  {
+    "cca3": "BMU",
+    "name": {
+      "common": "Bermuda"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "BOL",
+    "name": {
+      "common": "Bolivia"
+    },
+    "borders": [
+      "ARG",
+      "BRA",
+      "CHL",
+      "PRY",
+      "PER"
+    ]
+  },
+  {
+    "cca3": "BRA",
+    "name": {
+      "common": "Brazil"
+    },
+    "borders": [
+      "ARG",
+      "BOL",
+      "COL",
+      "GUF",
+      "GUY",
+      "PRY",
+      "PER",
+      "SUR",
+      "URY",
+      "VEN"
+    ]
+  },
+  {
+    "cca3": "BRB",
+    "name": {
+      "common": "Barbados"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "BRN",
+    "name": {
+      "common": "Brunei"
+    },
+    "borders": [
+      "MYS"
+    ]
+  },
+  {
+    "cca3": "BTN",
+    "name": {
+      "common": "Bhutan"
+    },
+    "borders": [
+      "CHN",
+      "IND"
+    ]
+  },
+  {
+    "cca3": "BVT",
+    "name": {
+      "common": "Bouvet Island"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "BWA",
+    "name": {
+      "common": "Botswana"
+    },
+    "borders": [
+      "NAM",
+      "ZAF",
+      "ZMB",
+      "ZWE"
+    ]
+  },
+  {
+    "cca3": "CAF",
+    "name": {
+      "common": "Central African Republic"
+    },
+    "borders": [
+      "CMR",
+      "TCD",
+      "COD",
+      "COG",
+      "SSD",
+      "SDN"
+    ]
+  },
+  {
+    "cca3": "CAN",
+    "name": {
+      "common": "Canada"
+    },
+    "borders": [
+      "USA"
+    ]
+  },
+  {
+    "cca3": "CCK",
+    "name": {
+      "common": "Cocos (Keeling) Islands"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "CIV",
+    "name": {
+      "common": "Ivory Coast"
+    },
+    "borders": [
+      "BFA",
+      "GHA",
+      "GIN",
+      "LBR",
+      "MLI"
+    ]
+  },
+  {
+    "cca3": "CMR",
+    "name": {
+      "common": "Cameroon"
+    },
+    "borders": [
+      "CAF",
+      "TCD",
+      "COG",
+      "GNQ",
+      "GAB",
+      "NGA"
+    ]
+  },
+  {
+    "cca3": "COD",
+    "name": {
+      "common": "DR Congo"
+    },
+    "borders": [
+      "AGO",
+      "BDI",
+      "CAF",
+      "COG",
+      "RWA",
+      "SSD",
+      "TZA",
+      "UGA",
+      "ZMB"
+    ]
+  },
+  {
+    "cca3": "COG",
+    "name": {
+      "common": "Congo"
+    },
+    "borders": [
+      "AGO",
+      "CMR",
+      "CAF",
+      "COD",
+      "GAB"
+    ]
+  },
+  {
+    "cca3": "COK",
+    "name": {
+      "common": "Cook Islands"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "COL",
+    "name": {
+      "common": "Colombia"
+    },
+    "borders": [
+      "BRA",
+      "ECU",
+      "PAN",
+      "PER",
+      "VEN"
+    ]
+  },
+  {
+    "cca3": "COM",
+    "name": {
+      "common": "Comoros"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "CPV",
+    "name": {
+      "common": "Cape Verde"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "CRI",
+    "name": {
+      "common": "Costa Rica"
+    },
+    "borders": [
+      "NIC",
+      "PAN"
+    ]
+  },
+  {
+    "cca3": "CUB",
+    "name": {
+      "common": "Cuba"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "CUW",
+    "name": {
+      "common": "Curaçao"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "CXR",
+    "name": {
+      "common": "Christmas Island"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "CYM",
+    "name": {
+      "common": "Cayman Islands"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "CYP",
+    "name": {
+      "common": "Cyprus"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "CZE",
+    "name": {
+      "common": "Czechia"
+    },
+    "borders": [
+      "AUT",
+      "DEU",
+      "POL",
+      "SVK"
+    ]
+  },
+  {
+    "cca3": "DEU",
+    "name": {
+      "common": "Germany"
+    },
+    "borders": [
+      "AUT",
+      "BEL",
+      "CZE",
+      "DNK",
+      "FRA",
+      "LUX",
+      "NLD",
+      "POL",
+      "CHE"
+    ]
+  },
+  {
+    "cca3": "DJI",
+    "name": {
+      "common": "Djibouti"
+    },
+    "borders": [
+      "ERI",
+      "ETH",
+      "SOM"
+    ]
+  },
+  {
+    "cca3": "DMA",
+    "name": {
+      "common": "Dominica"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "DNK",
+    "name": {
+      "common": "Denmark"
+    },
+    "borders": [
+      "DEU"
+    ]
+  },
+  {
+    "cca3": "DOM",
+    "name": {
+      "common": "Dominican Republic"
+    },
+    "borders": [
+      "HTI"
+    ]
+  },
+  {
+    "cca3": "DZA",
+    "name": {
+      "common": "Algeria"
+    },
+    "borders": [
+      "TUN",
+      "LBY",
+      "NER",
+      "ESH",
+      "MRT",
+      "MLI",
+      "MAR"
+    ]
+  },
+  {
+    "cca3": "ECU",
+    "name": {
+      "common": "Ecuador"
+    },
+    "borders": [
+      "COL",
+      "PER"
+    ]
+  },
+  {
+    "cca3": "EGY",
+    "name": {
+      "common": "Egypt"
+    },
+    "borders": [
+      "ISR",
+      "LBY",
+      "PSE",
+      "SDN"
+    ]
+  },
+  {
+    "cca3": "ERI",
+    "name": {
+      "common": "Eritrea"
+    },
+    "borders": [
+      "DJI",
+      "ETH",
+      "SDN"
+    ]
+  },
+  {
+    "cca3": "ESH",
+    "name": {
+      "common": "Western Sahara"
+    },
+    "borders": [
+      "DZA",
+      "MRT",
+      "MAR"
+    ]
+  },
+  {
+    "cca3": "ESP",
+    "name": {
+      "common": "Spain"
+    },
+    "borders": [
+      "AND",
+      "FRA",
+      "GIB",
+      "PRT",
+      "MAR"
+    ]
+  },
+  {
+    "cca3": "EST",
+    "name": {
+      "common": "Estonia"
+    },
+    "borders": [
+      "LVA",
+      "RUS"
+    ]
+  },
+  {
+    "cca3": "ETH",
+    "name": {
+      "common": "Ethiopia"
+    },
+    "borders": [
+      "DJI",
+      "ERI",
+      "KEN",
+      "SOM",
+      "SSD",
+      "SDN"
+    ]
+  },
+  {
+    "cca3": "FIN",
+    "name": {
+      "common": "Finland"
+    },
+    "borders": [
+      "NOR",
+      "SWE",
+      "RUS"
+    ]
+  },
+  {
+    "cca3": "FJI",
+    "name": {
+      "common": "Fiji"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "FLK",
+    "name": {
+      "common": "Falkland Islands"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "FRA",
+    "name": {
+      "common": "France"
+    },
+    "borders": [
+      "AND",
+      "BEL",
+      "DEU",
+      "ITA",
+      "LUX",
+      "MCO",
+      "ESP",
+      "CHE"
+    ]
+  },
+  {
+    "cca3": "FRO",
+    "name": {
+      "common": "Faroe Islands"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "FSM",
+    "name": {
+      "common": "Micronesia"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "GAB",
+    "name": {
+      "common": "Gabon"
+    },
+    "borders": [
+      "CMR",
+      "COG",
+      "GNQ"
+    ]
+  },
+  {
+    "cca3": "GBR",
+    "name": {
+      "common": "United Kingdom"
+    },
+    "borders": [
+      "IRL"
+    ]
+  },
+  {
+    "cca3": "GEO",
+    "name": {
+      "common": "Georgia"
+    },
+    "borders": [
+      "ARM",
+      "AZE",
+      "RUS",
+      "TUR"
+    ]
+  },
+  {
+    "cca3": "GGY",
+    "name": {
+      "common": "Guernsey"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "GHA",
+    "name": {
+      "common": "Ghana"
+    },
+    "borders": [
+      "BFA",
+      "CIV",
+      "TGO"
+    ]
+  },
+  {
+    "cca3": "GIB",
+    "name": {
+      "common": "Gibraltar"
+    },
+    "borders": [
+      "ESP"
+    ]
+  },
+  {
+    "cca3": "GIN",
+    "name": {
+      "common": "Guinea"
+    },
+    "borders": [
+      "CIV",
+      "GNB",
+      "LBR",
+      "MLI",
+      "SEN",
+      "SLE"
+    ]
+  },
+  {
+    "cca3": "GLP",
+    "name": {
+      "common": "Guadeloupe"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "GMB",
+    "name": {
+      "common": "Gambia"
+    },
+    "borders": [
+      "SEN"
+    ]
+  },
+  {
+    "cca3": "GNB",
+    "name": {
+      "common": "Guinea-Bissau"
+    },
+    "borders": [
+      "GIN",
+      "SEN"
+    ]
+  },
+  {
+    "cca3": "GNQ",
+    "name": {
+      "common": "Equatorial Guinea"
+    },
+    "borders": [
+      "CMR",
+      "GAB"
+    ]
+  },
+  {
+    "cca3": "GRC",
+    "name": {
+      "common": "Greece"
+    },
+    "borders": [
+      "ALB",
+      "BGR",
+      "TUR",
+      "MKD"
+    ]
+  },
+  {
+    "cca3": "GRD",
+    "name": {
+      "common": "Grenada"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "GRL",
+    "name": {
+      "common": "Greenland"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "GTM",
+    "name": {
+      "common": "Guatemala"
+    },
+    "borders": [
+      "BLZ",
+      "SLV",
+      "HND",
+      "MEX"
+    ]
+  },
+  {
+    "cca3": "GUF",
+    "name": {
+      "common": "French Guiana"
+    },
+    "borders": [
+      "BRA",
+      "SUR"
+    ]
+  },
+  {
+    "cca3": "GUM",
+    "name": {
+      "common": "Guam"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "GUY",
+    "name": {
+      "common": "Guyana"
+    },
+    "borders": [
+      "BRA",
+      "SUR",
+      "VEN"
+    ]
+  },
+  {
+    "cca3": "HKG",
+    "name": {
+      "common": "Hong Kong"
+    },
+    "borders": [
+      "CHN"
+    ]
+  },
+  {
+    "cca3": "HMD",
+    "name": {
+      "common": "Heard Island and McDonald Islands"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "HND",
+    "name": {
+      "common": "Honduras"
+    },
+    "borders": [
+      "GTM",
+      "SLV",
+      "NIC"
+    ]
+  },
+  {
+    "cca3": "HRV",
+    "name": {
+      "common": "Croatia"
+    },
+    "borders": [
+      "BIH",
+      "HUN",
+      "MNE",
+      "SRB",
+      "SVN"
+    ]
+  },
+  {
+    "cca3": "HTI",
+    "name": {
+      "common": "Haiti"
+    },
+    "borders": [
+      "DOM"
+    ]
+  },
+  {
+    "cca3": "HUN",
+    "name": {
+      "common": "Hungary"
+    },
+    "borders": [
+      "AUT",
+      "HRV",
+      "ROU",
+      "SRB",
+      "SVK",
+      "SVN",
+      "UKR"
+    ]
+  },
+  {
+    "cca3": "CHE",
+    "name": {
+      "common": "Switzerland"
+    },
+    "borders": [
+      "AUT",
+      "FRA",
+      "ITA",
+      "LIE",
+      "DEU"
+    ]
+  },
+  {
+    "cca3": "CHL",
+    "name": {
+      "common": "Chile"
+    },
+    "borders": [
+      "ARG",
+      "BOL",
+      "PER"
+    ]
+  },
+  {
+    "cca3": "CHN",
+    "name": {
+      "common": "China"
+    },
+    "borders": [
+      "AFG",
+      "BTN",
+      "MMR",
+      "HKG",
+      "IND",
+      "KAZ",
+      "NPL",
+      "PRK",
+      "KGZ",
+      "LAO",
+      "MAC",
+      "MNG",
+      "PAK",
+      "RUS",
+      "TJK",
+      "VNM"
+    ]
+  },
+  {
+    "cca3": "IDN",
+    "name": {
+      "common": "Indonesia"
+    },
+    "borders": [
+      "TLS",
+      "MYS",
+      "PNG"
+    ]
+  },
+  {
+    "cca3": "IMN",
+    "name": {
+      "common": "Isle of Man"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "IND",
+    "name": {
+      "common": "India"
+    },
+    "borders": [
+      "BGD",
+      "BTN",
+      "MMR",
+      "CHN",
+      "NPL",
+      "PAK"
+    ]
+  },
+  {
+    "cca3": "IOT",
+    "name": {
+      "common": "British Indian Ocean Territory"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "IRL",
+    "name": {
+      "common": "Ireland"
+    },
+    "borders": [
+      "GBR"
+    ]
+  },
+  {
+    "cca3": "IRN",
+    "name": {
+      "common": "Iran"
+    },
+    "borders": [
+      "AFG",
+      "ARM",
+      "AZE",
+      "IRQ",
+      "PAK",
+      "TUR",
+      "TKM"
+    ]
+  },
+  {
+    "cca3": "IRQ",
+    "name": {
+      "common": "Iraq"
+    },
+    "borders": [
+      "IRN",
+      "JOR",
+      "KWT",
+      "SAU",
+      "SYR",
+      "TUR"
+    ]
+  },
+  {
+    "cca3": "ISL",
+    "name": {
+      "common": "Iceland"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "ISR",
+    "name": {
+      "common": "Israel"
+    },
+    "borders": [
+      "EGY",
+      "JOR",
+      "LBN",
+      "PSE",
+      "SYR"
+    ]
+  },
+  {
+    "cca3": "ITA",
+    "name": {
+      "common": "Italy"
+    },
+    "borders": [
+      "AUT",
+      "FRA",
+      "SMR",
+      "SVN",
+      "CHE",
+      "VAT"
+    ]
+  },
+  {
+    "cca3": "JAM",
+    "name": {
+      "common": "Jamaica"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "JEY",
+    "name": {
+      "common": "Jersey"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "JOR",
+    "name": {
+      "common": "Jordan"
+    },
+    "borders": [
+      "IRQ",
+      "ISR",
+      "PSE",
+      "SAU",
+      "SYR"
+    ]
+  },
+  {
+    "cca3": "JPN",
+    "name": {
+      "common": "Japan"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "KAZ",
+    "name": {
+      "common": "Kazakhstan"
+    },
+    "borders": [
+      "CHN",
+      "KGZ",
+      "RUS",
+      "TKM",
+      "UZB"
+    ]
+  },
+  {
+    "cca3": "KEN",
+    "name": {
+      "common": "Kenya"
+    },
+    "borders": [
+      "ETH",
+      "SOM",
+      "SSD",
+      "TZA",
+      "UGA"
+    ]
+  },
+  {
+    "cca3": "KGZ",
+    "name": {
+      "common": "Kyrgyzstan"
+    },
+    "borders": [
+      "CHN",
+      "KAZ",
+      "TJK",
+      "UZB"
+    ]
+  },
+  {
+    "cca3": "KHM",
+    "name": {
+      "common": "Cambodia"
+    },
+    "borders": [
+      "LAO",
+      "THA",
+      "VNM"
+    ]
+  },
+  {
+    "cca3": "KIR",
+    "name": {
+      "common": "Kiribati"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "KNA",
+    "name": {
+      "common": "Saint Kitts and Nevis"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "KOR",
+    "name": {
+      "common": "South Korea"
+    },
+    "borders": [
+      "PRK"
+    ]
+  },
+  {
+    "cca3": "KWT",
+    "name": {
+      "common": "Kuwait"
+    },
+    "borders": [
+      "IRQ",
+      "SAU"
+    ]
+  },
+  {
+    "cca3": "LAO",
+    "name": {
+      "common": "Laos"
+    },
+    "borders": [
+      "MMR",
+      "KHM",
+      "CHN",
+      "THA",
+      "VNM"
+    ]
+  },
+  {
+    "cca3": "LBN",
+    "name": {
+      "common": "Lebanon"
+    },
+    "borders": [
+      "ISR",
+      "SYR"
+    ]
+  },
+  {
+    "cca3": "LBR",
+    "name": {
+      "common": "Liberia"
+    },
+    "borders": [
+      "GIN",
+      "CIV",
+      "SLE"
+    ]
+  },
+  {
+    "cca3": "LBY",
+    "name": {
+      "common": "Libya"
+    },
+    "borders": [
+      "DZA",
+      "TCD",
+      "EGY",
+      "NER",
+      "SDN",
+      "TUN"
+    ]
+  },
+  {
+    "cca3": "LCA",
+    "name": {
+      "common": "Saint Lucia"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "LIE",
+    "name": {
+      "common": "Liechtenstein"
+    },
+    "borders": [
+      "AUT",
+      "CHE"
+    ]
+  },
+  {
+    "cca3": "LKA",
+    "name": {
+      "common": "Sri Lanka"
+    },
+    "borders": [
+      "IND"
+    ]
+  },
+  {
+    "cca3": "LSO",
+    "name": {
+      "common": "Lesotho"
+    },
+    "borders": [
+      "ZAF"
+    ]
+  },
+  {
+    "cca3": "LTU",
+    "name": {
+      "common": "Lithuania"
+    },
+    "borders": [
+      "BLR",
+      "LVA",
+      "POL",
+      "RUS"
+    ]
+  },
+  {
+    "cca3": "LUX",
+    "name": {
+      "common": "Luxembourg"
+    },
+    "borders": [
+      "BEL",
+      "FRA",
+      "DEU"
+    ]
+  },
+  {
+    "cca3": "LVA",
+    "name": {
+      "common": "Latvia"
+    },
+    "borders": [
+      "BLR",
+      "EST",
+      "LTU",
+      "RUS"
+    ]
+  },
+  {
+    "cca3": "MAC",
+    "name": {
+      "common": "Macau"
+    },
+    "borders": [
+      "CHN"
+    ]
+  },
+  {
+    "cca3": "MAF",
+    "name": {
+      "common": "Saint Martin"
+    },
+    "borders": [
+      "SXM"
+    ]
+  },
+  {
+    "cca3": "MAR",
+    "name": {
+      "common": "Morocco"
+    },
+    "borders": [
+      "DZA",
+      "ESH",
+      "ESP"
+    ]
+  },
+  {
+    "cca3": "MCO",
+    "name": {
+      "common": "Monaco"
+    },
+    "borders": [
+      "FRA"
+    ]
+  },
+  {
+    "cca3": "MDA",
+    "name": {
+      "common": "Moldova"
+    },
+    "borders": [
+      "ROU",
+      "UKR"
+    ]
+  },
+  {
+    "cca3": "MDG",
+    "name": {
+      "common": "Madagascar"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "MDV",
+    "name": {
+      "common": "Maldives"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "MEX",
+    "name": {
+      "common": "Mexico"
+    },
+    "borders": [
+      "BLZ",
+      "GTM",
+      "USA"
+    ]
+  },
+  {
+    "cca3": "MHL",
+    "name": {
+      "common": "Marshall Islands"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "MKD",
+    "name": {
+      "common": "North Macedonia"
+    },
+    "borders": [
+      "ALB",
+      "BGR",
+      "GRC",
+      "UNK",
+      "SRB"
+    ]
+  },
+  {
+    "cca3": "MLI",
+    "name": {
+      "common": "Mali"
+    },
+    "borders": [
+      "DZA",
+      "BFA",
+      "GIN",
+      "CIV",
+      "MRT",
+      "NER",
+      "SEN"
+    ]
+  },
+  {
+    "cca3": "MLT",
+    "name": {
+      "common": "Malta"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "MMR",
+    "name": {
+      "common": "Myanmar"
+    },
+    "borders": [
+      "BGD",
+      "CHN",
+      "IND",
+      "LAO",
+      "THA"
+    ]
+  },
+  {
+    "cca3": "MNE",
+    "name": {
+      "common": "Montenegro"
+    },
+    "borders": [
+      "ALB",
+      "BIH",
+      "HRV",
+      "UNK",
+      "SRB"
+    ]
+  },
+  {
+    "cca3": "MNG",
+    "name": {
+      "common": "Mongolia"
+    },
+    "borders": [
+      "CHN",
+      "RUS"
+    ]
+  },
+  {
+    "cca3": "MNP",
+    "name": {
+      "common": "Northern Mariana Islands"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "MOZ",
+    "name": {
+      "common": "Mozambique"
+    },
+    "borders": [
+      "MWI",
+      "ZAF",
+      "SWZ",
+      "TZA",
+      "ZMB",
+      "ZWE"
+    ]
+  },
+  {
+    "cca3": "MRT",
+    "name": {
+      "common": "Mauritania"
+    },
+    "borders": [
+      "DZA",
+      "MLI",
+      "SEN",
+      "ESH"
+    ]
+  },
+  {
+    "cca3": "MSR",
+    "name": {
+      "common": "Montserrat"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "MTQ",
+    "name": {
+      "common": "Martinique"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "MUS",
+    "name": {
+      "common": "Mauritius"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "MWI",
+    "name": {
+      "common": "Malawi"
+    },
+    "borders": [
+      "MOZ",
+      "TZA",
+      "ZMB"
+    ]
+  },
+  {
+    "cca3": "MYS",
+    "name": {
+      "common": "Malaysia"
+    },
+    "borders": [
+      "BRN",
+      "IDN",
+      "THA"
+    ]
+  },
+  {
+    "cca3": "MYT",
+    "name": {
+      "common": "Mayotte"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "NAM",
+    "name": {
+      "common": "Namibia"
+    },
+    "borders": [
+      "AGO",
+      "BWA",
+      "ZAF",
+      "ZMB"
+    ]
+  },
+  {
+    "cca3": "NCL",
+    "name": {
+      "common": "New Caledonia"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "NER",
+    "name": {
+      "common": "Niger"
+    },
+    "borders": [
+      "DZA",
+      "BEN",
+      "BFA",
+      "TCD",
+      "LBY",
+      "MLI",
+      "NGA"
+    ]
+  },
+  {
+    "cca3": "NFK",
+    "name": {
+      "common": "Norfolk Island"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "NGA",
+    "name": {
+      "common": "Nigeria"
+    },
+    "borders": [
+      "BEN",
+      "CMR",
+      "TCD",
+      "NER"
+    ]
+  },
+  {
+    "cca3": "NIC",
+    "name": {
+      "common": "Nicaragua"
+    },
+    "borders": [
+      "CRI",
+      "HND"
+    ]
+  },
+  {
+    "cca3": "NIU",
+    "name": {
+      "common": "Niue"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "NLD",
+    "name": {
+      "common": "Netherlands"
+    },
+    "borders": [
+      "BEL",
+      "DEU"
+    ]
+  },
+  {
+    "cca3": "NOR",
+    "name": {
+      "common": "Norway"
+    },
+    "borders": [
+      "FIN",
+      "SWE",
+      "RUS"
+    ]
+  },
+  {
+    "cca3": "NPL",
+    "name": {
+      "common": "Nepal"
+    },
+    "borders": [
+      "CHN",
+      "IND"
+    ]
+  },
+  {
+    "cca3": "NRU",
+    "name": {
+      "common": "Nauru"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "NZL",
+    "name": {
+      "common": "New Zealand"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "OMN",
+    "name": {
+      "common": "Oman"
+    },
+    "borders": [
+      "SAU",
+      "ARE",
+      "YEM"
+    ]
+  },
+  {
+    "cca3": "PAK",
+    "name": {
+      "common": "Pakistan"
+    },
+    "borders": [
+      "AFG",
+      "CHN",
+      "IND",
+      "IRN"
+    ]
+  },
+  {
+    "cca3": "PAN",
+    "name": {
+      "common": "Panama"
+    },
+    "borders": [
+      "COL",
+      "CRI"
+    ]
+  },
+  {
+    "cca3": "PCN",
+    "name": {
+      "common": "Pitcairn Islands"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "PER",
+    "name": {
+      "common": "Peru"
+    },
+    "borders": [
+      "BOL",
+      "BRA",
+      "CHL",
+      "COL",
+      "ECU"
+    ]
+  },
+  {
+    "cca3": "PHL",
+    "name": {
+      "common": "Philippines"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "PLW",
+    "name": {
+      "common": "Palau"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "PNG",
+    "name": {
+      "common": "Papua New Guinea"
+    },
+    "borders": [
+      "IDN"
+    ]
+  },
+  {
+    "cca3": "POL",
+    "name": {
+      "common": "Poland"
+    },
+    "borders": [
+      "BLR",
+      "CZE",
+      "DEU",
+      "LTU",
+      "RUS",
+      "SVK",
+      "UKR"
+    ]
+  },
+  {
+    "cca3": "PRI",
+    "name": {
+      "common": "Puerto Rico"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "PRK",
+    "name": {
+      "common": "North Korea"
+    },
+    "borders": [
+      "CHN",
+      "KOR",
+      "RUS"
+    ]
+  },
+  {
+    "cca3": "PRT",
+    "name": {
+      "common": "Portugal"
+    },
+    "borders": [
+      "ESP"
+    ]
+  },
+  {
+    "cca3": "PRY",
+    "name": {
+      "common": "Paraguay"
+    },
+    "borders": [
+      "ARG",
+      "BOL",
+      "BRA"
+    ]
+  },
+  {
+    "cca3": "PSE",
+    "name": {
+      "common": "Palestine"
+    },
+    "borders": [
+      "ISR",
+      "EGY",
+      "JOR"
+    ]
+  },
+  {
+    "cca3": "PYF",
+    "name": {
+      "common": "French Polynesia"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "QAT",
+    "name": {
+      "common": "Qatar"
+    },
+    "borders": [
+      "SAU"
+    ]
+  },
+  {
+    "cca3": "REU",
+    "name": {
+      "common": "Réunion"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "ROU",
+    "name": {
+      "common": "Romania"
+    },
+    "borders": [
+      "BGR",
+      "HUN",
+      "MDA",
+      "SRB",
+      "UKR"
+    ]
+  },
+  {
+    "cca3": "RUS",
+    "name": {
+      "common": "Russia"
+    },
+    "borders": [
+      "AZE",
+      "BLR",
+      "CHN",
+      "EST",
+      "FIN",
+      "GEO",
+      "KAZ",
+      "PRK",
+      "LVA",
+      "LTU",
+      "MNG",
+      "NOR",
+      "POL",
+      "UKR"
+    ]
+  },
+  {
+    "cca3": "RWA",
+    "name": {
+      "common": "Rwanda"
+    },
+    "borders": [
+      "BDI",
+      "COD",
+      "TZA",
+      "UGA"
+    ]
+  },
+  {
+    "cca3": "SAU",
+    "name": {
+      "common": "Saudi Arabia"
+    },
+    "borders": [
+      "IRQ",
+      "JOR",
+      "KWT",
+      "OMN",
+      "QAT",
+      "ARE",
+      "YEM"
+    ]
+  },
+  {
+    "cca3": "SDN",
+    "name": {
+      "common": "Sudan"
+    },
+    "borders": [
+      "CAF",
+      "TCD",
+      "EGY",
+      "ERI",
+      "ETH",
+      "LBY",
+      "SSD"
+    ]
+  },
+  {
+    "cca3": "SEN",
+    "name": {
+      "common": "Senegal"
+    },
+    "borders": [
+      "GMB",
+      "GIN",
+      "GNB",
+      "MLI",
+      "MRT"
+    ]
+  },
+  {
+    "cca3": "SGP",
+    "name": {
+      "common": "Singapore"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "SGS",
+    "name": {
+      "common": "South Georgia"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "SHN",
+    "name": {
+      "common": "Saint Helena, Ascension and Tristan da Cunha"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "SJM",
+    "name": {
+      "common": "Svalbard and Jan Mayen"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "SLB",
+    "name": {
+      "common": "Solomon Islands"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "SLE",
+    "name": {
+      "common": "Sierra Leone"
+    },
+    "borders": [
+      "GIN",
+      "LBR"
+    ]
+  },
+  {
+    "cca3": "SLV",
+    "name": {
+      "common": "El Salvador"
+    },
+    "borders": [
+      "GTM",
+      "HND"
+    ]
+  },
+  {
+    "cca3": "SMR",
+    "name": {
+      "common": "San Marino"
+    },
+    "borders": [
+      "ITA"
+    ]
+  },
+  {
+    "cca3": "SOM",
+    "name": {
+      "common": "Somalia"
+    },
+    "borders": [
+      "DJI",
+      "ETH",
+      "KEN"
+    ]
+  },
+  {
+    "cca3": "SPM",
+    "name": {
+      "common": "Saint Pierre and Miquelon"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "SRB",
+    "name": {
+      "common": "Serbia"
+    },
+    "borders": [
+      "BIH",
+      "BGR",
+      "HRV",
+      "HUN",
+      "UNK",
+      "MKD",
+      "MNE",
+      "ROU"
+    ]
+  },
+  {
+    "cca3": "SSD",
+    "name": {
+      "common": "South Sudan"
+    },
+    "borders": [
+      "CAF",
+      "COD",
+      "ETH",
+      "KEN",
+      "SDN",
+      "UGA"
+    ]
+  },
+  {
+    "cca3": "STP",
+    "name": {
+      "common": "São Tomé and Príncipe"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "SUR",
+    "name": {
+      "common": "Suriname"
+    },
+    "borders": [
+      "BRA",
+      "GUF",
+      "GUY"
+    ]
+  },
+  {
+    "cca3": "SVK",
+    "name": {
+      "common": "Slovakia"
+    },
+    "borders": [
+      "AUT",
+      "CZE",
+      "HUN",
+      "POL",
+      "UKR"
+    ]
+  },
+  {
+    "cca3": "SVN",
+    "name": {
+      "common": "Slovenia"
+    },
+    "borders": [
+      "AUT",
+      "HRV",
+      "ITA",
+      "HUN"
+    ]
+  },
+  {
+    "cca3": "SWE",
+    "name": {
+      "common": "Sweden"
+    },
+    "borders": [
+      "FIN",
+      "NOR"
+    ]
+  },
+  {
+    "cca3": "SWZ",
+    "name": {
+      "common": "Eswatini"
+    },
+    "borders": [
+      "MOZ",
+      "ZAF"
+    ]
+  },
+  {
+    "cca3": "SXM",
+    "name": {
+      "common": "Sint Maarten"
+    },
+    "borders": [
+      "MAF"
+    ]
+  },
+  {
+    "cca3": "SYC",
+    "name": {
+      "common": "Seychelles"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "SYR",
+    "name": {
+      "common": "Syria"
+    },
+    "borders": [
+      "IRQ",
+      "ISR",
+      "JOR",
+      "LBN",
+      "TUR"
+    ]
+  },
+  {
+    "cca3": "TCA",
+    "name": {
+      "common": "Turks and Caicos Islands"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "TCD",
+    "name": {
+      "common": "Chad"
+    },
+    "borders": [
+      "CMR",
+      "CAF",
+      "LBY",
+      "NER",
+      "NGA",
+      "SDN"
+    ]
+  },
+  {
+    "cca3": "TGO",
+    "name": {
+      "common": "Togo"
+    },
+    "borders": [
+      "BEN",
+      "BFA",
+      "GHA"
+    ]
+  },
+  {
+    "cca3": "THA",
+    "name": {
+      "common": "Thailand"
+    },
+    "borders": [
+      "MMR",
+      "KHM",
+      "LAO",
+      "MYS"
+    ]
+  },
+  {
+    "cca3": "TJK",
+    "name": {
+      "common": "Tajikistan"
+    },
+    "borders": [
+      "AFG",
+      "CHN",
+      "KGZ",
+      "UZB"
+    ]
+  },
+  {
+    "cca3": "TKL",
+    "name": {
+      "common": "Tokelau"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "TKM",
+    "name": {
+      "common": "Turkmenistan"
+    },
+    "borders": [
+      "AFG",
+      "IRN",
+      "KAZ",
+      "UZB"
+    ]
+  },
+  {
+    "cca3": "TLS",
+    "name": {
+      "common": "Timor-Leste"
+    },
+    "borders": [
+      "IDN"
+    ]
+  },
+  {
+    "cca3": "TON",
+    "name": {
+      "common": "Tonga"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "TTO",
+    "name": {
+      "common": "Trinidad and Tobago"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "TUN",
+    "name": {
+      "common": "Tunisia"
+    },
+    "borders": [
+      "DZA",
+      "LBY"
+    ]
+  },
+  {
+    "cca3": "TUR",
+    "name": {
+      "common": "Türkiye"
+    },
+    "borders": [
+      "ARM",
+      "AZE",
+      "BGR",
+      "GEO",
+      "GRC",
+      "IRN",
+      "IRQ",
+      "SYR"
+    ]
+  },
+  {
+    "cca3": "TUV",
+    "name": {
+      "common": "Tuvalu"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "TWN",
+    "name": {
+      "common": "Taiwan"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "TZA",
+    "name": {
+      "common": "Tanzania"
+    },
+    "borders": [
+      "BDI",
+      "COD",
+      "KEN",
+      "MWI",
+      "MOZ",
+      "RWA",
+      "UGA",
+      "ZMB"
+    ]
+  },
+  {
+    "cca3": "UGA",
+    "name": {
+      "common": "Uganda"
+    },
+    "borders": [
+      "COD",
+      "KEN",
+      "RWA",
+      "SSD",
+      "TZA"
+    ]
+  },
+  {
+    "cca3": "UKR",
+    "name": {
+      "common": "Ukraine"
+    },
+    "borders": [
+      "BLR",
+      "HUN",
+      "MDA",
+      "POL",
+      "ROU",
+      "RUS",
+      "SVK"
+    ]
+  },
+  {
+    "cca3": "UMI",
+    "name": {
+      "common": "United States Minor Outlying Islands"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "UNK",
+    "name": {
+      "common": "Kosovo"
+    },
+    "borders": [
+      "ALB",
+      "MKD",
+      "MNE",
+      "SRB"
+    ]
+  },
+  {
+    "cca3": "URY",
+    "name": {
+      "common": "Uruguay"
+    },
+    "borders": [
+      "ARG",
+      "BRA"
+    ]
+  },
+  {
+    "cca3": "USA",
+    "name": {
+      "common": "United States"
+    },
+    "borders": [
+      "CAN",
+      "MEX"
+    ]
+  },
+  {
+    "cca3": "UZB",
+    "name": {
+      "common": "Uzbekistan"
+    },
+    "borders": [
+      "AFG",
+      "KAZ",
+      "KGZ",
+      "TJK",
+      "TKM"
+    ]
+  },
+  {
+    "cca3": "VAT",
+    "name": {
+      "common": "Vatican City"
+    },
+    "borders": [
+      "ITA"
+    ]
+  },
+  {
+    "cca3": "VCT",
+    "name": {
+      "common": "Saint Vincent and the Grenadines"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "VEN",
+    "name": {
+      "common": "Venezuela"
+    },
+    "borders": [
+      "BRA",
+      "COL",
+      "GUY"
+    ]
+  },
+  {
+    "cca3": "VGB",
+    "name": {
+      "common": "British Virgin Islands"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "VIR",
+    "name": {
+      "common": "United States Virgin Islands"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "VNM",
+    "name": {
+      "common": "Vietnam"
+    },
+    "borders": [
+      "KHM",
+      "CHN",
+      "LAO"
+    ]
+  },
+  {
+    "cca3": "VUT",
+    "name": {
+      "common": "Vanuatu"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "WLF",
+    "name": {
+      "common": "Wallis and Futuna"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "WSM",
+    "name": {
+      "common": "Samoa"
+    },
+    "borders": []
+  },
+  {
+    "cca3": "YEM",
+    "name": {
+      "common": "Yemen"
+    },
+    "borders": [
+      "OMN",
+      "SAU"
+    ]
+  },
+  {
+    "cca3": "ZAF",
+    "name": {
+      "common": "South Africa"
+    },
+    "borders": [
+      "BWA",
+      "LSO",
+      "MOZ",
+      "NAM",
+      "SWZ",
+      "ZWE"
+    ]
+  },
+  {
+    "cca3": "ZMB",
+    "name": {
+      "common": "Zambia"
+    },
+    "borders": [
+      "AGO",
+      "BWA",
+      "COD",
+      "MWI",
+      "MOZ",
+      "NAM",
+      "TZA",
+      "ZWE"
+    ]
+  },
+  {
+    "cca3": "ZWE",
+    "name": {
+      "common": "Zimbabwe"
+    },
+    "borders": [
+      "BWA",
+      "MOZ",
+      "ZAF",
+      "ZMB"
+    ]
+  }
+]

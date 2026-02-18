@@ -1,0 +1,17 @@
+quarkus:
+  datasource:
+    devservices:
+      enabled: true
+      image-name: postgres:16-alpine
+
+  liquibase:
+    migrate-at-start: true
+    change-log: db/changelog/db.changelog-master.yaml
+
+  hibernate-orm:
+    schema-management:
+      strategy: validate
+
+country-data:
+  source: classpath
+  classpath-path: countries.json

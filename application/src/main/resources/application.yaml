@@ -1,0 +1,65 @@
+quarkus:
+  datasource:
+    db-kind: postgresql
+    username: pathfinder
+    password: pathfinder
+    jdbc:
+      url: jdbc:postgresql://localhost:5432/pathfinder
+    devservices:
+      enabled: true
+      image-name: postgres:16-alpine
+
+  hibernate-orm:
+    schema-management:
+      strategy: validate
+
+  liquibase:
+    migrate-at-start: true
+    change-log: db/changelog/db.changelog-master.yaml
+
+  http:
+    port: 8080
+
+  swagger-ui:
+    always-include: true
+
+  smallrye-health:
+    ui:
+      always-include: true
+
+  container-image:
+    builder: jib
+    image: pwc-quarkus-path-finder
+    tag: latest
+    build: false
+  jib:
+    base-jvm-image: eclipse-temurin:21-jre
+
+country-data:
+  source: url
+  url: https://raw.githubusercontent.com/mledoze/countries/master/countries.json
+  classpath-path: countries.json
+
+# MicroProfile Fault Tolerance configuration
+# Property format: fully.qualified.ClassName/methodName/AnnotationType/parameter
+
+# RoutingController - Rate Limiting
+"cz.pwc.pathfinder.restserver.controller.RoutingController/findRoute/RateLimit/value": 100
+"cz.pwc.pathfinder.restserver.controller.RoutingController/findRoute/RateLimit/window": 1
+"cz.pwc.pathfinder.restserver.controller.RoutingController/findRoute/RateLimit/windowUnit": SECONDS
+
+# RoutingController - Circuit Breaker (skipOn stays in annotation — not externally configurable)
+"cz.pwc.pathfinder.restserver.controller.RoutingController/findRoute/CircuitBreaker/requestVolumeThreshold": 10
+"cz.pwc.pathfinder.restserver.controller.RoutingController/findRoute/CircuitBreaker/failureRatio": 0.5
+"cz.pwc.pathfinder.restserver.controller.RoutingController/findRoute/CircuitBreaker/delay": 10000
+"cz.pwc.pathfinder.restserver.controller.RoutingController/findRoute/CircuitBreaker/delayUnit": MILLIS
+
+# UrlCountryDataLoader - Retry with exponential backoff (retryOn stays in annotation — not externally configurable)
+"cz.pwc.pathfinder.restclient.loader.UrlCountryDataLoader/loadCountryData/Retry/maxRetries": 3
+"cz.pwc.pathfinder.restclient.loader.UrlCountryDataLoader/loadCountryData/Retry/delay": 2000
+"cz.pwc.pathfinder.restclient.loader.UrlCountryDataLoader/loadCountryData/ExponentialBackoff/factor": 2
+
+# UrlCountryDataLoader - Circuit Breaker
+"cz.pwc.pathfinder.restclient.loader.UrlCountryDataLoader/loadCountryData/CircuitBreaker/requestVolumeThreshold": 5
+"cz.pwc.pathfinder.restclient.loader.UrlCountryDataLoader/loadCountryData/CircuitBreaker/failureRatio": 0.5
+"cz.pwc.pathfinder.restclient.loader.UrlCountryDataLoader/loadCountryData/CircuitBreaker/delay": 30000

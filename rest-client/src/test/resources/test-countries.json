@@ -1,0 +1,12 @@
+[
+  {
+    "cca3": "CZE",
+    "name": { "common": "Czech Republic" },
+    "borders": ["AUT", "DEU", "POL", "SVK"]
+  },
+  {
+    "cca3": "AUT",
+    "name": { "common": "Austria" },
+    "borders": ["CZE", "DEU", "HUN", "ITA", "LIE", "SVK", "SVN", "CHE"]
+  }
+]
